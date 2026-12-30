@@ -85,7 +85,7 @@ h1{font-size:clamp(2.5rem,11vw,4rem);text-shadow:0 2px 0 #fff,0 0 18px rgba(255,
 @keyframes pop{from{transform:scale(.85);opacity:0}}
 
 #ending{text-align:center;padding-top:80px;padding-bottom:120px}
-#ending .script{font-size:2.6rem}
+#ending .script{font-family:var(--body);font-size:2.6rem;overflow-wrap:break-word}
 .gift{font-size:3.4rem;margin-bottom:12px}
 
 #music{
